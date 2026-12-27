@@ -2,7 +2,6 @@ program heartpattern;
 var 
 ligne, colonne:integer;
 begin
-
 	for Ligne:=0 to 5 do 
   begin
 	for colonne:=0 to 6 do 
@@ -14,5 +13,4 @@ begin
       end;
     writeln;
    end;
-   
 end.
