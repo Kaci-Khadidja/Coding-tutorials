@@ -1,4 +1,4 @@
-program heartpattern;
+program heart_pattern;
 var 
 ligne, colonne:integer;
 begin
