@@ -1,8 +1,7 @@
-program heartpattern;
+program heart_pattern;
 var 
 ligne, colonne:integer;
-begin
-
+begin
 	for Ligne:=0 to 5 do 
   begin
 	for colonne:=0 to 6 do 
@@ -13,6 +12,5 @@ begin
 	      write  ('  ');
       end;
     writeln;
-   end;
-   
+   end;
 end.
